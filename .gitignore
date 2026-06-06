@@ -1,0 +1,9 @@
+# Tránh push thư mục node_modules của cả 2 bên
+**/node_modules/
+
+# Tránh push file môi trường bảo mật của backend
+lab3-backend/.env
+
+# Các file rác hệ điều hành
+.DS_Store
+Thumbs.db
